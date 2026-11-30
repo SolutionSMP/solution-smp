@@ -1,7 +1,7 @@
 {
   "serverName": "Drift Development",
-  "serverIp": "play.example.com",
-  "bedrockPort": 19132,
+  "serverIp": "solutionsmp.mcsh.gg",
+  "bedrockPort": 25565,
   "bedrockPlayersCanJoin": true,
   "discordLink": "https://discord.gg/S763GafZPR",
   "logoPath": "",
